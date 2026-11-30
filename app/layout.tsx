@@ -1,3 +1,5 @@
+import "./globals.css";
+
 export const metadata = {
   title: "FoodHub - Workplace Food Ordering",
   description: "Order delicious meals at your workplace",
