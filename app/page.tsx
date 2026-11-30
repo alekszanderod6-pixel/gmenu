@@ -14,14 +14,14 @@ export default function HomePage() {
           </div>
           <nav className="flex items-center space-x-4">
             <Link
-              href="/coming-soon"
+              href="/auth/login"
               className="px-4 py-2 text-gray-700 hover:text-primary-600 transition-colors"
             >
               Login
             </Link>
             <Link
-              href="/coming-soon"
-              className="px-6 py-2 bg-primary-600 text-white rounded-lg hover:bg-primary-700 transition-colors"
+              href="/auth/signup"
+              className="px-6 py-2 bg-primary-600 text-white rounded-lg hover:bg-primary-700 transition-colors shadow-lg"
             >
               Sign Up
             </Link>
@@ -40,16 +40,16 @@ export default function HomePage() {
         </p>
         <div className="flex justify-center space-x-4">
           <Link
-            href="/coming-soon"
+            href="/auth/signup"
             className="px-8 py-4 bg-primary-600 text-white rounded-lg hover:bg-primary-700 transition-all shadow-xl text-lg font-semibold"
           >
             Get Started
           </Link>
           <Link
-            href="/coming-soon"
+            href="/auth/login"
             className="px-8 py-4 bg-white text-primary-600 rounded-lg hover:bg-gray-50 transition-all shadow-xl border border-primary-200 text-lg font-semibold"
           >
-            View Menu
+            Sign In
           </Link>
         </div>
       </section>
