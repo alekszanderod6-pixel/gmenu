@@ -7,7 +7,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { formatDate, formatCurrency, isOrderingOpen } from '@/lib/utils';
-import { UtensilsCrossed, TrendingUp, Calendar, Award } from 'lucide-react';
+import { UtensilsCrossed, TrendingUp, Calendar, Award, FileText } from 'lucide-react';
 import Image from 'next/image';
 
 export default function DashboardPage() {
